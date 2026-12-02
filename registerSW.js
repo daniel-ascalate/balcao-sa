@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/balcao-sa/sw.js', { scope: '/balcao-sa/' })})}
